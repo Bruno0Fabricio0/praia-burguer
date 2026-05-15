@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-dark: #0d0d0d;
+  --bg-darker: #050505;
+  --brown-dark: #4a2c17;
+  --brown-medium: #6b4423;
+  --beige-light: #f8e9d6;
+  --orange-vibrant: #ff7a3c;
+  --orange-hover: #e66a33;
+  --gold-soft: #dab944;
+  --white: #ffffff;
+  --text-light: #f0f0f0;
+  --text-muted: #b0b0b0;
+  --glass-bg: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.55);
+}
+
+.logo-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.logo-icon-wrapper {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(145deg, rgba(255, 122, 60, 0.2), rgba(218, 185, 68, 0.2));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(255, 122, 60, 0.4),
+              0 0 40px rgba(218, 185, 68, 0.2);
+  margin-bottom: 1rem;
+  border: 3px solid rgba(255, 122, 60, 0.5);
+}
+
+.logo-main-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.logo-text {
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, var(--orange-vibrant), var(--gold-soft));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.logo-subtitle {
+  font-size: 1.1rem;
+  color: var(--beige-light);
+  font-weight: 300;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.logo-img {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(145deg, rgba(255, 122, 60, 0.8), rgba(218, 185, 68, 0.8));
+  box-shadow: 0 4px 15px rgba(255, 122, 60, 0.4);
+}
+
+.logo-img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(255, 122, 60, 0.6);
+}
+
+.footer-logo .logo-img {
+  height: 55px;
+  width: 55px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
